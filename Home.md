@@ -18,7 +18,7 @@ Welcome to the EasyIOS wiki!
 
 * [EasyIOS 2.0 发布，基于 MVVM 的 IOS 开发框架](http://www.oschina.net/news/54062/easyios-2-0-released)
 
-* [EasyIOS用Model-View-ViewModel构建iOS App](http://m.oschina.net/blog/294176)
+* [EasyIOS用Model-View-ViewModel构建iOS App](http://www.oschina.net/blog/294176)
 
 * [Swift语言主流学习资源](https://github.com/ipader/SwiftGuide)
 
